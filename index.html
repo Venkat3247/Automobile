@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AutoVerse — Experience the pinnacle of automotive excellence. Discover luxury, performance, and innovation in every drive.">
+    <title>AutoVerse | Luxury Automobiles</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ========== HEADER / NAVBAR ========== -->
+    <header class="header" id="header">
+        <div class="header__container">
+            <a href="#" class="header__logo">
+                <span class="logo__icon">⬡</span>
+                <span class="logo__text">Auto<span class="logo__accent">Verse</span></span>
+            </a>
+
+            <nav class="header__nav" id="nav">
+                <ul class="nav__list">
+                    <li><a href="#home" class="nav__link active">Home</a></li>
+                    <li><a href="#models" class="nav__link">Models</a></li>
+                    <li><a href="#features" class="nav__link">Features</a></li>
+                    <li><a href="#gallery" class="nav__link">Gallery</a></li>
+                    <li><a href="#testimonials" class="nav__link">Reviews</a></li>
+                    <li><a href="#contact" class="nav__link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header__actions">
+                <a href="#contact" class="btn btn--primary btn--sm">Book Test Drive</a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ========== HERO CAR SLIDESHOW (No text — clean images only) ========== -->
+    <section class="hero-slideshow-section" id="home">
+        <div class="hero__slideshow">
+            <div class="hero__slide active">
+                <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=1920&h=1080&fit=crop" alt="Luxury car">
+            </div>
+            <div class="hero__slide">
+                <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1920&h=1080&fit=crop" alt="Sports car on road">
+            </div>
+            <div class="hero__slide">
+                <img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=1920&h=1080&fit=crop" alt="Red supercar">
+            </div>
+            <div class="hero__slide">
+                <img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?w=1920&h=1080&fit=crop" alt="Yellow sports car">
+            </div>
+            <div class="hero__slide">
+                <img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=1920&h=1080&fit=crop" alt="Classic car sunset">
+            </div>
+            <!-- Slide indicators -->
+            <div class="hero__indicators">
+                <span class="hero__dot active"></span>
+                <span class="hero__dot"></span>
+                <span class="hero__dot"></span>
+                <span class="hero__dot"></span>
+                <span class="hero__dot"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== HERO TEXT CONTENT (Separate div below slideshow) ========== -->
+    <section class="hero-content-section">
+        <div class="container">
+            <div class="hero__content">
+                <span class="hero__badge">✦ 2026 Collection Now Available</span>
+                <h1 class="hero__title">
+                    Redefine Your
+                    <span class="hero__title--gradient">Driving Experience</span>
+                </h1>
+                <p class="hero__subtitle">
+                    Where engineering mastery meets breathtaking design. Discover automobiles that don't just move you — they inspire you.
+                </p>
+                <div class="hero__cta">
+                    <a href="#models" class="btn btn--primary btn--lg">Explore Models</a>
+                    <a href="#features" class="btn btn--outline btn--lg">
+                        <span class="btn__play">▶</span> Watch Film
+                    </a>
+                </div>
+                <div class="hero__stats">
+                    <div class="hero__stat">
+                        <span class="hero__stat-number" data-count="850">0</span>
+                        <span class="hero__stat-label">Horsepower</span>
+                    </div>
+                    <div class="hero__stat-divider"></div>
+                    <div class="hero__stat">
+                        <span class="hero__stat-number" data-count="2.4">0</span>
+                        <span class="hero__stat-label">0–100 km/h (s)</span>
+                    </div>
+                    <div class="hero__stat-divider"></div>
+                    <div class="hero__stat">
+                        <span class="hero__stat-number" data-count="340">0</span>
+                        <span class="hero__stat-label">Top Speed (km/h)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== MODELS SECTION ========== -->
+    <section class="models" id="models">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Fleet</span>
+                <h2 class="section-title">Iconic <span class="text-gradient">Models</span></h2>
+                <p class="section-desc">Each model is a masterpiece — engineered for performance, designed for desire.</p>
+            </div>
+
+            <div class="models__grid">
+                <!-- Card 1 -->
+                <div class="model-card" id="model-phantom">
+                    <div class="model-card__image">
+                        <img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=600&h=400&fit=crop" alt="AutoVerse Phantom GT" loading="lazy">
+                        <div class="model-card__badge">New</div>
+                    </div>
+                    <div class="model-card__content">
+                        <span class="model-card__category">Grand Tourer</span>
+                        <h3 class="model-card__name">Phantom GT</h3>
+                        <p class="model-card__desc">Effortless power meets timeless elegance. The Phantom GT delivers 650 HP of pure exhilaration.</p>
+                        <div class="model-card__specs">
+                            <div class="spec"><span class="spec__value">650</span><span class="spec__label">HP</span></div>
+                            <div class="spec"><span class="spec__value">3.2s</span><span class="spec__label">0-100</span></div>
+                            <div class="spec"><span class="spec__value">AWD</span><span class="spec__label">Drive</span></div>
+                        </div>
+                        <div class="model-card__footer">
+                            <span class="model-card__price">From $185,000</span>
+                            <a href="#" class="btn btn--sm btn--primary">Configure →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="model-card" id="model-apex">
+                    <div class="model-card__image">
+                        <img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?w=600&h=400&fit=crop" alt="AutoVerse Apex RS" loading="lazy">
+                        <div class="model-card__badge badge--hot">Hot</div>
+                    </div>
+                    <div class="model-card__content">
+                        <span class="model-card__category">Supercar</span>
+                        <h3 class="model-card__name">Apex RS</h3>
+                        <p class="model-card__desc">Born on the track, perfected for the road. The Apex RS is raw, unfiltered adrenaline.</p>
+                        <div class="model-card__specs">
+                            <div class="spec"><span class="spec__value">850</span><span class="spec__label">HP</span></div>
+                            <div class="spec"><span class="spec__value">2.4s</span><span class="spec__label">0-100</span></div>
+                            <div class="spec"><span class="spec__value">RWD</span><span class="spec__label">Drive</span></div>
+                        </div>
+                        <div class="model-card__footer">
+                            <span class="model-card__price">From $320,000</span>
+                            <a href="#" class="btn btn--sm btn--primary">Configure →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="model-card" id="model-nova">
+                    <div class="model-card__image">
+                        <img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=600&h=400&fit=crop" alt="AutoVerse Nova EV" loading="lazy">
+                        <div class="model-card__badge badge--eco">EV</div>
+                    </div>
+                    <div class="model-card__content">
+                        <span class="model-card__category">Electric</span>
+                        <h3 class="model-card__name">Nova EV</h3>
+                        <p class="model-card__desc">Zero emissions, infinite thrills. The future of driving is electric — and it's breathtaking.</p>
+                        <div class="model-card__specs">
+                            <div class="spec"><span class="spec__value">580</span><span class="spec__label">HP</span></div>
+                            <div class="spec"><span class="spec__value">3.0s</span><span class="spec__label">0-100</span></div>
+                            <div class="spec"><span class="spec__value">600km</span><span class="spec__label">Range</span></div>
+                        </div>
+                        <div class="model-card__footer">
+                            <span class="model-card__price">From $145,000</span>
+                            <a href="#" class="btn btn--sm btn--primary">Configure →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FEATURES SECTION ========== -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Why AutoVerse</span>
+                <h2 class="section-title">Engineering <span class="text-gradient">Perfection</span></h2>
+                <p class="section-desc">Every detail is crafted with obsessive precision, from the engine block to the stitching on the seats.</p>
+            </div>
+
+            <div class="features__grid">
+                <div class="feature-card" id="feature-engine">
+                    <div class="feature-card__icon">⚡</div>
+                    <h3 class="feature-card__title">Twin-Turbo V12</h3>
+                    <p class="feature-card__desc">Our hand-assembled 6.5L V12 engine delivers power that's both relentless and refined.</p>
+                </div>
+                <div class="feature-card" id="feature-aero">
+                    <div class="feature-card__icon">💨</div>
+                    <h3 class="feature-card__title">Active Aerodynamics</h3>
+                    <p class="feature-card__desc">AI-driven aero surfaces adapt in real-time for maximum downforce or efficiency.</p>
+                </div>
+                <div class="feature-card" id="feature-interior">
+                    <div class="feature-card__icon">🪶</div>
+                    <h3 class="feature-card__title">Hand-Stitched Leather</h3>
+                    <p class="feature-card__desc">Italian full-grain leather, individually stitched by master craftsmen over 37 hours.</p>
+                </div>
+                <div class="feature-card" id="feature-safety">
+                    <div class="feature-card__icon">🛡️</div>
+                    <h3 class="feature-card__title">360° Safety Suite</h3>
+                    <p class="feature-card__desc">LiDAR, radar, and AI-vision work together for Level 3+ autonomous protection.</p>
+                </div>
+                <div class="feature-card" id="feature-carbon">
+                    <div class="feature-card__icon">🔩</div>
+                    <h3 class="feature-card__title">Carbon Fibre Chassis</h3>
+                    <p class="feature-card__desc">Aerospace-grade carbon fibre monocoque weighing just 1,380 kg — featherlight, fortress-strong.</p>
+                </div>
+                <div class="feature-card" id="feature-sound">
+                    <div class="feature-card__icon">🔊</div>
+                    <h3 class="feature-card__title">Immersive Sound</h3>
+                    <p class="feature-card__desc">A 23-speaker Meridian system tuned specifically for the AutoVerse cabin acoustics.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PARALLAX BANNER ========== -->
+    <section class="parallax-banner">
+        <div class="parallax-banner__overlay"></div>
+        <div class="parallax-banner__content">
+            <h2 class="parallax-banner__title">Performance Is a <span class="text-gradient">Feeling</span></h2>
+            <p class="parallax-banner__desc">It's the way your pulse quickens. The way the world blurs. It's the moment you realize — this is what you were made for.</p>
+            <a href="#contact" class="btn btn--primary btn--lg">Schedule a Test Drive</a>
+        </div>
+    </section>
+
+    <!-- ========== GALLERY SECTION ========== -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Visual Journey</span>
+                <h2 class="section-title">The <span class="text-gradient">Gallery</span></h2>
+                <p class="section-desc">A curated collection of automotive artistry — every angle tells a story.</p>
+            </div>
+
+            <div class="gallery__grid">
+                <div class="gallery__item gallery__item--wide" id="gallery-1">
+                    <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=800&h=500&fit=crop" alt="Luxury car front view" loading="lazy">
+                    <div class="gallery__item-overlay">
+                        <span>Phantom GT — Front Profile</span>
+                    </div>
+                </div>
+                <div class="gallery__item" id="gallery-2">
+                    <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=500&h=500&fit=crop" alt="Car on winding road" loading="lazy">
+                    <div class="gallery__item-overlay">
+                        <span>Mountain Pass</span>
+                    </div>
+                </div>
+                <div class="gallery__item" id="gallery-3">
+                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=500&h=500&fit=crop" alt="Car interior dashboard" loading="lazy">
+                    <div class="gallery__item-overlay">
+                        <span>Cockpit View</span>
+                    </div>
+                </div>
+                <div class="gallery__item" id="gallery-4">
+                    <img src="https://images.unsplash.com/photo-1617531653332-bd46c24f2068?w=500&h=500&fit=crop" alt="Sports car rear view" loading="lazy">
+                    <div class="gallery__item-overlay">
+                        <span>Apex RS — Rear</span>
+                    </div>
+                </div>
+                <div class="gallery__item gallery__item--wide" id="gallery-5">
+                    <img src="https://images.unsplash.com/photo-1542362567-b07e54358753?w=800&h=500&fit=crop" alt="Car at sunset" loading="lazy">
+                    <div class="gallery__item-overlay">
+                        <span>Golden Hour</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== TESTIMONIALS SECTION ========== -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">What Owners Say</span>
+                <h2 class="section-title">Driven by <span class="text-gradient">Passion</span></h2>
+                <p class="section-desc">Hear from those who live and breathe AutoVerse every single day.</p>
+            </div>
+
+            <div class="testimonials__grid">
+                <div class="testimonial-card" id="testimonial-1">
+                    <div class="testimonial-card__stars">★★★★★</div>
+                    <p class="testimonial-card__text">"The Phantom GT isn't just a car — it's a sanctuary. Every drive feels like the first. I've owned Ferraris, Lamborghinis, but nothing compares."</p>
+                    <div class="testimonial-card__author">
+                        <div class="testimonial-card__avatar">JR</div>
+                        <div>
+                            <span class="testimonial-card__name">James Rodriguez</span>
+                            <span class="testimonial-card__role">Phantom GT Owner</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card testimonial-card--featured" id="testimonial-2">
+                    <div class="testimonial-card__stars">★★★★★</div>
+                    <p class="testimonial-card__text">"The Apex RS made me fall in love with driving again. The way it communicates through the steering, the raw sound of the V12 — it's automotive poetry."</p>
+                    <div class="testimonial-card__author">
+                        <div class="testimonial-card__avatar">SK</div>
+                        <div>
+                            <span class="testimonial-card__name">Sarah Kimura</span>
+                            <span class="testimonial-card__role">Apex RS Owner</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card" id="testimonial-3">
+                    <div class="testimonial-card__stars">★★★★★</div>
+                    <p class="testimonial-card__text">"Going electric never felt so exciting. The Nova EV is silent, ferocious, and guilt-free. It's genuinely the future — and it's arrived early."</p>
+                    <div class="testimonial-card__author">
+                        <div class="testimonial-card__avatar">MC</div>
+                        <div>
+                            <span class="testimonial-card__name">Marcus Chen</span>
+                            <span class="testimonial-card__role">Nova EV Owner</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== NEWSLETTER / CTA SECTION ========== -->
+    <section class="cta-section" id="contact">
+        <div class="container">
+            <div class="cta-box">
+                <div class="cta-box__content">
+                    <span class="section-tag">Get In Touch</span>
+                    <h2 class="cta-box__title">Ready to Experience <span class="text-gradient">AutoVerse</span>?</h2>
+                    <p class="cta-box__desc">Book a private consultation, schedule a test drive, or configure your dream car. Fill in your details and our concierge team will reach out within 24 hours.</p>
+                    <form class="cta-form" id="cta-form">
+                        <div class="cta-form__row">
+                            <div class="cta-form__group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" placeholder="e.g. Alexander Monroe" required>
+                            </div>
+                            <div class="cta-form__group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" placeholder="e.g. alex@email.com" required>
+                            </div>
+                        </div>
+                        <div class="cta-form__row">
+                            <div class="cta-form__group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" placeholder="e.g. +1 (555) 000-0000">
+                            </div>
+                            <div class="cta-form__group">
+                                <label for="model-select">Interested Model</label>
+                                <select id="model-select">
+                                    <option value="">Select a model</option>
+                                    <option value="phantom">Phantom GT</option>
+                                    <option value="apex">Apex RS</option>
+                                    <option value="nova">Nova EV</option>
+                                    <option value="custom">Custom Build</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="cta-form__group cta-form__group--full">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" rows="4" placeholder="Tell us about your dream car..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn--primary btn--lg btn--full" id="submit-btn">
+                            Send Inquiry <span class="btn__arrow">→</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer__top">
+                <div class="footer__brand">
+                    <a href="#" class="header__logo">
+                        <span class="logo__icon">⬡</span>
+                        <span class="logo__text">Auto<span class="logo__accent">Verse</span></span>
+                    </a>
+                    <p class="footer__brand-desc">Pioneering the art of automotive excellence since 1987. Every car we build is a love letter to the open road.</p>
+                    <div class="footer__socials">
+                        <a href="#" class="footer__social-link" aria-label="Facebook">𝕏</a>
+                        <a href="#" class="footer__social-link" aria-label="Instagram">📷</a>
+                        <a href="#" class="footer__social-link" aria-label="YouTube">▶️</a>
+                        <a href="#" class="footer__social-link" aria-label="LinkedIn">in</a>
+                    </div>
+                </div>
+
+                <div class="footer__links-group">
+                    <h4 class="footer__heading">Models</h4>
+                    <ul class="footer__links">
+                        <li><a href="#">Phantom GT</a></li>
+                        <li><a href="#">Apex RS</a></li>
+                        <li><a href="#">Nova EV</a></li>
+                        <li><a href="#">Custom Builds</a></li>
+                        <li><a href="#">Concept Cars</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__links-group">
+                    <h4 class="footer__heading">Company</h4>
+                    <ul class="footer__links">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press Kit</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                        <li><a href="#">Investor Relations</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__links-group">
+                    <h4 class="footer__heading">Support</h4>
+                    <ul class="footer__links">
+                        <li><a href="#">Service Centers</a></li>
+                        <li><a href="#">Owner's Portal</a></li>
+                        <li><a href="#">Warranty</a></li>
+                        <li><a href="#">Roadside Assist</a></li>
+                        <li><a href="#">FAQs</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__links-group">
+                    <h4 class="footer__heading">Legal</h4>
+                    <ul class="footer__links">
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Cookie Settings</a></li>
+                        <li><a href="#">Compliance</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p>&copy; 2026 AutoVerse. All rights reserved. Crafted with obsession.</p>
+                <p class="footer__tagline">Drive the extraordinary.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========== BACK TO TOP ========== -->
+    <a href="#home" class="back-to-top" id="back-to-top" aria-label="Back to top">↑</a>
+
+    <script src="script.js"></script>
+</body>
+</html>
